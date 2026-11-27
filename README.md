@@ -1,0 +1,9 @@
+# 本机 Agent 自动化提示词
+
+三个可复制到自动化任务中的提示词。
+
+- [本机 Agent 会话巡查](prompts/local-agent-session-check.md)
+- [Owl 动态 Agent 会话观察](prompts/owl-agent-usage-observer.md)
+- [auto_agent](prompts/auto-agent.md)
+
+提示词中的 `%USERPROFILE%` 指运行自动化的 Windows 用户目录。
